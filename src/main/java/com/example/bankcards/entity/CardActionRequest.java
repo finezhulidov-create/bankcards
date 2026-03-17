@@ -22,7 +22,7 @@ public class CardActionRequest {
     @Enumerated(EnumType.STRING)
     private CardActionType cardActionType;
     @Enumerated(EnumType.STRING)
-    private RequestType requestType;
+    private RequestStatus requestStatus;
 
     private String userComment;
     private String adminComment;

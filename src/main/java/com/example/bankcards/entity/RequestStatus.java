@@ -1,5 +1,5 @@
 package com.example.bankcards.entity;
 
-public enum RequestType {
+public enum RequestStatus {
     PENDING, APPROVED, REJECTED
 }
